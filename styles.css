@@ -1,0 +1,249 @@
+@font-face {
+    font-family: LovecraftST;
+    src: url('fonts/KS Bistra.otf');
+}
+
+@font-face {
+    font-family: Humaroid;
+    src: url('fonts/Humaroid.otf');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    box-sizing: border-box;
+    text-shadow: 1px 1px 1px rgba(90, 90, 90, 0.9);
+}
+
+body{
+    background-image: url('images/background.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: url('cursors/cursor32.png'), auto;
+}
+
+/* Header */
+
+.intro-container{
+    text-align: center;
+
+    font-family: Humaroid;
+    color: #ffffff;
+	text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.9);
+}
+
+.intro-title{
+    font-size: 60px;
+    padding-top: 8px;
+}
+
+.intro-text{
+    font-size: 38px;
+}
+
+/* Servers List */
+
+.servers-container{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding-top: 8px;
+    gap: 200px;
+}
+
+.server-block-krashly,
+.server-block-mankind {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    color: #ffffff;
+    background-size: cover;
+
+    width: 30%;
+    min-height: 750px;
+    max-height: 750px;
+    padding-top: 20px;
+    border-radius: 100px;
+    overflow: hidden;
+}
+
+.server-block-krashly {
+    font-family: LovecraftST;
+    background-image: url('images/krashly-bg.jpg');
+    background-position: 0px;
+	box-shadow: 0px 14px 100px #000000,
+                0px -10px 10px #000000 inset,
+				1px 1px 40px #000000 inset;
+	border: 1px solid rgba(56, 37, 24, 0.6);
+}
+
+.server-block-mankind {
+    font-family: Humaroid;
+    background-image: url('images/mankind-bg.jpg');
+	box-shadow: 0px 14px 100px rgba(255, 255, 255, 0.6),
+                0px -10px 10px rgba(255, 255, 255, 0.6) inset,
+				1px 1px 40px rgba(255, 255, 255, 0.6) inset;
+	border: 2px solid #ffffff;
+}
+
+.logo-img{
+    width: 200px;
+    height: 200px;
+    align-self: center;
+    margin-bottom: 20px;
+}
+
+.logo-text{
+    font-size: 38px;
+}
+
+.server-text-krashly,
+.server-text-mankind{
+    margin: 30px 20px 0px 20px;
+}
+
+.server-text-mankind{
+    font-size: 22px;
+}
+
+.server-text-krashly{
+    font-size: 19px;
+}
+
+.server-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    overflow: hidden;
+}
+
+.goto-button-krashly,
+.goto-button-mankind{
+    width: 100%;
+    height: 60px;
+    border-radius: 0 0 100px 100px;
+    border-top: 2px solid rgba(255, 255, 255, 0.1);
+    transition: background-color 100ms ease;
+
+    color: #ffffff;
+    background-color: #00000080;
+}
+
+.a-button{
+    width: 100%;
+    height: 100%;
+    outline: none;
+    border: none;
+    text-decoration: none;
+}
+
+.goto-button-krashly{
+    font-family: LovecraftST;
+    border-top: 2px solid rgba(56, 37, 24, 0.6);
+    font-size: 26px;
+}
+
+.goto-button-mankind{
+    font-family: Humaroid;
+    border-top: 2px solid #ffffff;
+    font-size: 30px;
+}
+
+.goto-button-krashly:hover,
+.goto-button-mankind:hover{
+    background-color: #4747476c;
+    cursor: url('cursors/pointer32.png'), pointer;
+}
+
+.goto-button-krashly:active{
+    background-color: #4232299d;
+}
+.goto-button-mankind:active{
+    background-color: #9999999d;
+}
+
+/* Footer */
+
+.footer{
+    font-family: Humaroid;
+    font-size: 20px;
+    color: #ffffff;
+
+    position:fixed;
+    left:0;
+    bottom:0;
+    height:2.8%;
+    width:100%;
+
+    background: #0000007c;
+}
+
+.glitch {
+    font-weight: bold;
+    text-transform: uppercase;
+    position: relative;
+    text-shadow: 0.05em 0 0 #00fffc, -0.03em -0.04em 0 #fc00ff,
+        0.025em 0.04em 0 #fffc00;
+    animation: glitch 725ms infinite;
+}
+
+.glitch span {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.glitch span:first-child {
+    animation: glitch 500ms infinite;
+    clip-path: polygon(0 0, 100% 0, 100% 35%, 0 35%);
+    transform: translate(-0.04em, -0.03em);
+    opacity: 0.75;
+}
+
+.glitch span:last-child {
+    animation: glitch 375ms infinite;
+    clip-path: polygon(0 65%, 100% 65%, 100% 100%, 0 100%);
+    transform: translate(0.04em, 0.03em);
+    opacity: 0.75;
+}
+
+@keyframes glitch {
+    0% {
+        text-shadow: 0.05em 0 0 #00fffc, -0.03em -0.04em 0 #fc00ff,
+        0.025em 0.04em 0 #fffc00;
+    }
+    15% {
+        text-shadow: 0.05em 0 0 #00fffc, -0.03em -0.04em 0 #fc00ff,
+        0.025em 0.04em 0 #fffc00;
+    }
+    16% {
+        text-shadow: -0.05em -0.025em 0 #00fffc, 0.025em 0.035em 0 #fc00ff,
+        -0.05em -0.05em 0 #fffc00;
+    }
+    49% {
+        text-shadow: -0.05em -0.025em 0 #00fffc, 0.025em 0.035em 0 #fc00ff,
+        -0.05em -0.05em 0 #fffc00;
+    }
+    50% {
+        text-shadow: 0.05em 0.035em 0 #00fffc, 0.03em 0 0 #fc00ff,
+        0 -0.04em 0 #fffc00;
+    }
+    99% {
+        text-shadow: 0.05em 0.035em 0 #00fffc, 0.03em 0 0 #fc00ff,
+        0 -0.04em 0 #fffc00;
+    }
+    100% {
+        text-shadow: -0.05em 0 0 #00fffc, -0.025em -0.04em 0 #fc00ff,
+        -0.04em -0.025em 0 #fffc00;
+    }
+}
